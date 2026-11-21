@@ -44,7 +44,6 @@
   <project path="frameworks/av" remote="lineage" name="android_frameworks_av" groups="pdk,sysui-studio" />
   <project path="frameworks/hardware/interfaces" remote="lineage" name="android_frameworks_hardware_interfaces" groups="pdk,sysui-studio" />
   <project path="frameworks/libs/systemui" remote="lineage" name="android_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
-  <project path="frameworks/native" remote="lineage" name="android_frameworks_native" groups="pdk,sysui-studio" />
   <project path="frameworks/opt/car/services" remote="lineage" name="android_frameworks_opt_car_services" groups="pdk-cw-fs,pdk-fs" />
   <project path="frameworks/opt/telephony" remote="lineage" name="android_frameworks_opt_telephony" groups="pdk,sysui-studio" />
   <project path="hardware/broadcom/libbt" remote="lineage" name="android_hardware_broadcom_libbt" groups="pdk" />
@@ -78,7 +77,6 @@
   <project path="packages/inputmethods/LeanbackIME" remote="lineage" name="android_packages_inputmethods_LeanbackIME" groups="pdk-fs" />
   <project path="packages/modules/adb" remote="lineage" name="android_packages_modules_adb" groups="pdk" />
   <project path="packages/modules/Bluetooth" remote="lineage" name="android_packages_modules_Bluetooth" groups="pdk" />
-  <project path="packages/modules/Connectivity" remote="lineage" name="android_packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/modules/ImsMedia" remote="lineage" name="android_packages_modules_ImsMedia" groups="pdk" />
   <project path="packages/modules/IntentResolver" remote="lineage" name="android_packages_modules_IntentResolver" groups="pdk,sysui-studio" />
   <project path="packages/modules/NeuralNetworks" remote="lineage" name="android_packages_modules_NeuralNetworks" groups="pdk-cw-fs,pdk-fs" />
@@ -93,7 +91,6 @@
   <project path="packages/providers/CalendarProvider" remote="lineage" name="android_packages_providers_CalendarProvider" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/providers/CallLogProvider" remote="lineage" name="android_packages_providers_CallLogProvider" groups="pdk-fs" />
   <project path="packages/providers/ContactsProvider" remote="lineage" name="android_packages_providers_ContactsProvider" groups="pdk-cw-fs,pdk-fs" />
-  <project path="packages/providers/DownloadProvider" remote="lineage" name="android_packages_providers_DownloadProvider" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/providers/MediaProvider" remote="lineage" name="android_packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="packages/providers/TelephonyProvider" remote="lineage" name="android_packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" />
   <project path="packages/screensavers/PhotoTable" remote="lineage" name="android_packages_screensavers_PhotoTable" groups="pdk-fs" />
@@ -119,9 +116,7 @@
   <project path="system/media" remote="lineage" name="android_system_media" groups="pdk" />
   <project path="system/memory/libion" remote="lineage" name="android_system_memory_libion" groups="pdk" />
   <project path="system/memory/libdmabufheap" remote="lineage" name="android_system_memory_libdmabufheap" groups="pdk" />
-  <project path="system/netd" remote="lineage" name="android_system_netd" groups="pdk" />
   <project path="system/security" remote="lineage" name="android_system_security" groups="pdk" />
-  <project path="system/sepolicy" remote="lineage" name="android_system_sepolicy" groups="pdk" />
   <project path="system/update_engine" remote="lineage" name="android_system_update_engine" groups="pdk" />
   <project path="system/usb" remote="lineage" name="android_system_usb" groups="pdk" />
   <project path="system/vold" remote="lineage" name="android_system_vold" groups="pdk" />
@@ -153,6 +148,7 @@
   <project path="hardware/lineage/compat" remote="lineage" name="android_hardware_lineage_compat" />
   <project path="hardware/lineage/generic-ims" remote="lineage" name="android_hardware_lineage_generic-ims" />
   <project path="hardware/lineage/interfaces" remote="lineage" name="android_hardware_lineage_interfaces" />
+  <project path="lineage-sdk" remote="lineage" name="android_lineage-sdk" />
   <project path="packages/apps/Aperture" remote="lineage" name="android_packages_apps_Aperture" />
   <project path="packages/apps/AudioFX" remote="lineage" name="android_packages_apps_AudioFX" />
   <project path="packages/apps/Backgrounds" remote="lineage" name="android_packages_apps_Backgrounds" />
