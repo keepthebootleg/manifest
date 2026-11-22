@@ -125,7 +125,6 @@
   <!-- LineageOS additions -->
   <project path="device/lineage/atv" remote="lineage" name="android_device_lineage_atv" />
   <project path="device/lineage/car" remote="lineage" name="android_device_lineage_car" />
-  <project path="device/lineage/sepolicy" remote="lineage" name="android_device_lineage_sepolicy" />
   <project path="external/bash" remote="lineage" name="android_external_bash" />
   <project path="external/chromium-webview/patches" remote="lineage" name="android_external_chromium-webview_patches" groups="pdk" revision="main" >
     <linkfile src="os_pickup.bp" dest="external/chromium-webview/Android.bp" />
