@@ -16,6 +16,7 @@
   <project path="bootable/recovery" remote="bootleggers" name="android_bootable_recovery" groups="pdk" />
   <project path="build/soong" remote="bootleggers" name="build_soong" groups="pdk,tradefed,sysui-studio" />
   <project path="device/lineage/sepolicy" remote="bootleggers" name="android_device_lineage_sepolicy" />
+  <project path="frameworks/av" remote="bootleggers" name="android_frameworks_av" groups="pdk,sysui-studio" />
   <project path="frameworks/base" remote="bootleggers" name="frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="frameworks/native" remote="bootleggers" name="android_frameworks_native" groups="pdk,sysui-studio" />
   <project path="manifest" remote="bootleggers" name="manifest" />

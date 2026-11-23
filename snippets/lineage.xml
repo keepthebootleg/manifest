@@ -40,7 +40,6 @@
   <project path="external/v4l2_codec2" remote="lineage" name="android_external_v4l2_codec2" groups="pdk" />
   <project path="external/wpa_supplicant_8" remote="lineage" name="android_external_wpa_supplicant_8" groups="pdk" />
   <project path="external/zstd" remote="lineage" name="android_external_zstd" />
-  <project path="frameworks/av" remote="lineage" name="android_frameworks_av" groups="pdk,sysui-studio" />
   <project path="frameworks/hardware/interfaces" remote="lineage" name="android_frameworks_hardware_interfaces" groups="pdk,sysui-studio" />
   <project path="frameworks/libs/systemui" remote="lineage" name="android_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="frameworks/opt/car/services" remote="lineage" name="android_frameworks_opt_car_services" groups="pdk-cw-fs,pdk-fs" />
