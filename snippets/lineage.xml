@@ -7,7 +7,6 @@
            revision="refs/heads/lineage-24.0" />
 
   <!-- AOSP Projects sources from LineageOS -->
-  <project path="art" remote="lineage" name="android_art" groups="pdk" />
   <project path="bionic" remote="lineage" name="android_bionic" groups="pdk" />
   <project path="bootable/deprecated-ota" remote="lineage" name="android_bootable_deprecated-ota" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" />
   <project path="development" remote="lineage" name="android_development" groups="developers,pdk-cw-fs,pdk-fs,sysui-studio" />
@@ -41,7 +40,6 @@
   <project path="external/wpa_supplicant_8" remote="lineage" name="android_external_wpa_supplicant_8" groups="pdk" />
   <project path="external/zstd" remote="lineage" name="android_external_zstd" />
   <project path="frameworks/hardware/interfaces" remote="lineage" name="android_frameworks_hardware_interfaces" groups="pdk,sysui-studio" />
-  <project path="frameworks/libs/systemui" remote="lineage" name="android_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="frameworks/opt/car/services" remote="lineage" name="android_frameworks_opt_car_services" groups="pdk-cw-fs,pdk-fs" />
   <project path="frameworks/opt/telephony" remote="lineage" name="android_frameworks_opt_telephony" groups="pdk,sysui-studio" />
   <project path="hardware/broadcom/libbt" remote="lineage" name="android_hardware_broadcom_libbt" groups="pdk" />
@@ -67,7 +65,6 @@
   <project path="packages/apps/SettingsIntelligence" remote="lineage" name="android_packages_apps_SettingsIntelligence" groups="pdk-fs" />
   <project path="packages/apps/Stk" remote="lineage" name="android_packages_apps_Stk" groups="apps_stk,pdk-fs" />
   <project path="packages/apps/Tag" remote="lineage" name="android_packages_apps_Tag" groups="pdk-fs" />
-  <project path="packages/apps/ThemePicker" remote="lineage" name="android_packages_apps_ThemePicker" groups="pdk-fs,sysui-studio" />
   <project path="packages/apps/TvSystemUI" remote="lineage" name="android_packages_apps_TvSystemUI" groups="pdk-fs" />
   <project path="packages/apps/TV" remote="lineage" name="android_packages_apps_TV" groups="pdk" />
   <project path="packages/apps/WallpaperPicker2" remote="lineage" name="android_packages_apps_WallpaperPicker2" groups="pdk-fs,sysui-studio" />
