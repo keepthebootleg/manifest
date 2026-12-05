@@ -23,7 +23,7 @@
   <project path="build/soong" remote="bootleggers" name="build_soong" groups="pdk,tradefed,sysui-studio" />
   <project path="device/lineage/sepolicy" remote="keepthebootleg" name="device_lineage_sepolicy" />
   <project path="external/bouncycastle" remote="keepthebootleg" name="external_bouncycastle" groups="pdk,tradefed,sysui-studio" />
-  <project path="frameworks/av" remote="keepthebootleg" name="android_frameworks_av" groups="pdk,sysui-studio" />
+  <project path="frameworks/av" remote="keepthebootleg" name="frameworks_av" groups="pdk,sysui-studio" />
   <project path="frameworks/base" remote="keepthebootleg" name="frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="frameworks/libs/systemui" remote="bootleggers" name="frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
   <project path="frameworks/native" remote="keepthebootleg" name="frameworks_native" groups="pdk,sysui-studio" />
