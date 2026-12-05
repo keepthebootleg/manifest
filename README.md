@@ -14,7 +14,7 @@ Before anything, install git-lfs through your distro package manager. After that
 
 To initialize your local repository, use this command:
 
-	repo init -u https://github.com/Bootleggers-ROTL/manifest.git -b wiribio --git-lfs
+	repo init -u https://github.com/keepthebootleg/manifest.git -b wiribio --git-lfs
 
 Then, be sure to add your device manifest in your local_manifests folder and finally, do:
 
